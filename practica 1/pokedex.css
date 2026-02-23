@@ -1,0 +1,128 @@
+/* Ajustes visuales mínimos */
+body {
+  min-height: 100vh;
+  background-color: #ffd84d
+}
+
+/* Carta de Pokémon (cuando la generes por JS) */
+.poke-card {
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.poke-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,.08);
+}
+
+/* Imagen dentro de la card */
+.poke-img-wrap {
+  background: #f8f9fa;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.poke-img {
+  max-height: 140px;
+  width: 100%;
+  object-fit: contain;
+}
+
+/* Tipos (iconos o badges) */
+.type-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+/* ===== Tema Pokédex ===== */
+
+/* Fondo celeste */
+.bg-sky {
+  background: #79d6ff; 
+  min-height: 100vh;
+}
+
+/* Texto amarillo con borde azul oscuro */
+.pokedex-title,
+.pokedex-text {
+  color: #ffd84d; /* amarillo */
+  -webkit-text-stroke: 2px #0b2a6f; 
+  text-shadow: 2px #0b2a6f;
+}
+
+/* Card amarilla con borde azul oscuro */
+.poke-card {
+  background: #ffd84d;          
+  border: 3px solid #0b2a6f;   
+  border-radius: 16px;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.poke-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.7rem 1.2rem rgba(11, 42, 111, 0.25);
+}
+
+/* Títulos dentro de las cards */
+.poke-card .card-title,
+.poke-card .text-muted,
+.poke-card .small {
+  color: #ffd84d;
+  -webkit-text-stroke: 1.5px #0b2a6f;
+  text-shadow: 1.5px #0b2a6f;
+}
+
+/* Quita el “gris” de bootstrap en text-muted dentro de la card */
+.poke-card .text-muted {
+  opacity: 1;
+}
+
+/* Contenedor de imagen */
+.poke-img-wrap {
+  background: rgba(255, 255, 255, 0.45);
+  border: 2px solid #0b2a6f;
+  border-radius: 14px;
+  padding: 10px;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Imagen */
+.poke-img {
+  max-height: 140px;
+  width: 100%;
+  object-fit: contain;
+}
+
+/* Input de filtro con borde azul */
+.form-control {
+  border: 2px solid #0b2a6f !important;
+  border-radius: 12px !important;
+}
+
+/* Card del filtro (la que contiene el input) */
+.card.shadow-sm {
+  border: 3px solid #0b2a6f;
+  border-radius: 16px;
+}
+
+/* Badges (si alguno queda) */
+.badge.text-bg-primary {
+  background: #0b2a6f !important;
+  border: 2px solid #0b2a6f;
+}
+
+/* Iconos de tipo */
+.type-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
